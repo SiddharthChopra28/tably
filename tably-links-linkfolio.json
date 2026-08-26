@@ -1,0 +1,144 @@
+{
+  "version": 2,
+  "exportedAt": "2026-07-25T00:00:00.000Z",
+  "groups": [
+    {
+      "id": "f332b682-d133-42fa-829d-e052d5faa6b3",
+      "name": "Entertainment",
+      "links": [
+        {
+          "id": "564a6e1a-7034-4df0-9afd-384e1d7108a0",
+          "name": "Youtube",
+          "url": "http://youtube.com"
+        },
+        {
+          "id": "3e11a51d-3a83-4472-b9e7-6db1b5861ab6",
+          "name": "Reddit",
+          "url": "http://reddit.com"
+        },
+        {
+          "id": "b2b17fce-bd71-43a1-9fa9-f87c62e2f681",
+          "name": "OpenGuessr",
+          "url": "http://openguessr.com"
+        },
+        {
+          "id": "18a51f69-8894-4cf7-baaf-7ec151f45bfe",
+          "name": "Monkeytype",
+          "url": "http://monkeytype.com"
+        },
+        {
+          "id": "8698a0c1-333e-4a55-8df5-675d2d7e39a4",
+          "name": "X",
+          "url": "http://x.com"
+        },
+        {
+          "id": "74b801e3-a110-42f8-9534-5e204c89a1c2",
+          "name": "Instagram",
+          "url": "http://instagram.com"
+        },
+        {
+          "id": "8e4925b9-f1ef-4ce3-b735-f8f69635b4b1",
+          "name": "ESPNCricinfo",
+          "url": "http://espncricinfo.com"
+        },
+        {
+          "id": "74d56e1c-e2d1-4e01-b71f-60935612962f",
+          "name": "Twitch",
+          "url": "http://twitch.tv"
+        },
+        {
+          "id": "c370e335-c83e-40eb-a597-c1aaad2a251d",
+          "name": "Jio Hotstar",
+          "url": "http://jiohotstar.com"
+        }
+      ]
+    },
+    {
+      "id": "cfd66b26-aa5d-4100-83ce-f2011a786aeb",
+      "name": "Work",
+      "links": [
+        {
+          "id": "7a4ad1de-3ce3-4667-9837-b6fe5958068c",
+          "name": "Github",
+          "url": "http://github.com"
+        },
+        {
+          "id": "e2ffe53e-a245-4043-ab47-5c964afda6de",
+          "name": "Codeforces",
+          "url": "http://codeforces.com"
+        },
+        {
+          "id": "b0a074f3-a3f8-4177-a347-9873f2b9f698",
+          "name": "Google Keep",
+          "url": "http://keep.google.com"
+        },
+        {
+          "id": "646d9e00-fc9d-4921-8ab8-a100677ba1cc",
+          "name": "Gmail (Personal)",
+          "url": "http://mail.google.com/mail/u/0"
+        },
+        {
+          "id": "1add4bb9-522a-491c-9c6e-3caafa5abe31",
+          "name": "Gmail (IITR)",
+          "url": "http://mail.google.com/mail/u/1"
+        },
+        {
+          "id": "eb3b4dfa-7e07-4e42-8b50-5d372829ec2f",
+          "name": "Linkedin",
+          "url": "http://linkedin.com"
+        },
+        {
+          "id": "0db81886-a49a-41ad-b175-425ae9d2f936",
+          "name": "Drive",
+          "url": "http://drive.google.com"
+        },
+        {
+          "id": "e394df1c-16b4-422f-9912-4eef0b9cbf5a",
+          "name": "AIS",
+          "url": "http://academics.iitr.ac.in"
+        }
+      ]
+    },
+    {
+      "id": "df39edbb-c5d6-4c0b-97e0-f77c27d668d9",
+      "name": "AIs",
+      "links": [
+        {
+          "id": "b3d95d12-b37c-468e-8ae8-fa75645b88e0",
+          "name": "ChatGPT",
+          "url": "http://chat.openai.com"
+        },
+        {
+          "id": "6689fbd3-1465-4deb-a60d-95c58ab38e32",
+          "name": "Perplexity",
+          "url": "http://perplexity.ai"
+        },
+        {
+          "id": "64759320-4c8f-41f6-a065-582fab14f276",
+          "name": "Gemini",
+          "url": "http://gemini.google.com"
+        },
+        {
+          "id": "8b3c3ad4-d5c1-45d3-a7e5-35ab2b043069",
+          "name": "Claude",
+          "url": "http://claude.ai"
+        },
+        {
+          "id": "8a939c0a-f2a5-4cd0-bd17-8e612433ee91",
+          "name": "Lovable",
+          "url": "http://lovable.ai"
+        },
+        {
+          "id": "8586ff2d-922b-402f-b7fa-aa110441cd35",
+          "name": "Bolt",
+          "url": "http://bolt.new"
+        },
+        {
+          "id": "4293b425-944d-415d-8ffc-49bb00f57046",
+          "name": "v0",
+          "url": "http://v0.app"
+        }
+      ]
+    }
+  ]
+}
